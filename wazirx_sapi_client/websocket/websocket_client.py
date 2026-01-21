@@ -14,7 +14,7 @@ from wazirx_sapi_client.rest import Client
 class BaseWebsocketClient:
     """Wazirx Websocket client implementation"""
 
-    def __init__(self, api_key="", secret_key=""):
+    def __init__(self, api_key=os.getenv('API_KEY'), secret_key=os.getenv('SECRET_KEY')):
         """
         Initialize the object.
         Arguments:
@@ -27,7 +27,7 @@ class BaseWebsocketClient:
 
 
 class WebsocketClient(BaseWebsocketClient):
-    def __init__(self, api_key="", secret_key=""):
+    def __init__(self, api_key=os.getenv('API_KEY'), secret_key=os.getenv('SECRET_KEY')):
         super(WebsocketClient, self).__init__(api_key, secret_key)
 
     def get_auth_token(self):

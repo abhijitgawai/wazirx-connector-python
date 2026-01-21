@@ -17,8 +17,8 @@ async def main():
 
     """
     # Keys for private events
-    api_key = "test_api_key"
-    secret_key = "test_secret_key"
+    api_key = os.getenv('API_KEY')
+    secret_key = os.getenv('SECRET_KEY')
 
     ws_client = WebsocketClient(api_key=api_key, secret_key=secret_key)
 

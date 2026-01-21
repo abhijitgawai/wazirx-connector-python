@@ -15,7 +15,7 @@ class BaseClient(object):
     API_URL = 'https://api.wazirx.com/sapi/'
 
     def __init__(
-            self, api_key="", secret_key=""
+            self, api_key=os.getenv('API_KEY'), secret_key=os.getenv('SECRET_KEY')
     ):
         self.api_key = api_key
         self.secret_key = secret_key
@@ -24,7 +24,7 @@ class BaseClient(object):
 
 class Client(BaseClient):
     def __init__(
-            self, api_key="", secret_key=""
+            self, api_key=os.getenv('API_KEY'), secret_key=os.getenv('SECRET_KEY')
     ):
         super(Client, self).__init__(api_key, secret_key)
 
