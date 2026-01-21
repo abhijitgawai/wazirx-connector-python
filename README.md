@@ -15,6 +15,10 @@ Generate **API KEY** and **Secret Key** from Wazirx website [here](https://wazir
 pip3 install -r requirements.txt
 ```
 
+### Configuration
+Update the `.env` file with your actual API and Secret keys.
+
+
 ## Features
 
 #### Current
